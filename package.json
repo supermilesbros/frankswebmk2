@@ -1,0 +1,42 @@
+{
+  "name": "nuxt-ui-pro-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.57",
+    "@iconify-json/simple-icons": "^1.2.43",
+    "@nuxt/ui-pro": "^3.2.0",
+    "@types/leaflet": "^1.9.20",
+    "@vite-pwa/nuxt": "1.0.4",
+    "leaflet": "^1.9.4",
+    "nuxt": "^4.0.3",
+    "vue-leaflet": "^0.1.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.5.2",
+    "eslint": "^9.31.0",
+    "typescript": "^5.8.3",
+    "vue-tsc": "^3.0.1"
+  },
+  "resolutions": {
+    "unimport": "4.1.1"
+  },
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "vue-demi"
+    ]
+  },
+  "packageManager": "pnpm@10.13.1"
+}
